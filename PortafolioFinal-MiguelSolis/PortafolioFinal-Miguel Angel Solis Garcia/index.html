@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Miguel Ángel Solís García</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+
+  <header data-aos="fade-down">
+    <h1>Mi Portafolio</h1>
+    <nav>
+      <a href="#projects">Proyectos</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#tech">Tecnologías</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" data-aos="zoom-in">
+    <div class="hero-content">
+      <img src="assets/perfil.png" alt="Perfil" class="profile-photo">
+      <h2>Miguel Ángel Solís García</h2>
+      <p>Estudiante de ISW | Backend · Frontend · Bases de Datos</p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section" data-aos="fade-up">
+    <h2>Mis Proyectos</h2>
+    <div id="projectsContainer" class="projects-grid"></div>
+  </section>
+
+  <section id="about" class="about-section" data-aos="fade-up">
+    <h2>Sobre Mí</h2>
+
+    <p>
+      Hola, soy Miguel Ángel Solís García, estudiante de la Universidad ITSON Navojoa en el área de Ingeniería en Software, 
+      apasionado por el desarrollo de tecnologías que aporten soluciones reales, eficientes y escalables.
+      Me especializo en el desarrollo Frontend y Backend, además del diseño de interfaces modernas y funcionales. 
+      Tengo experiencia creando aplicaciones web dinámicas, codigos limpios en java, backoffices administrativos, 
+      y sistemas conectados a bases de datos como Firebase y MongoDB.
+    </p>
+  </section>
+
+  <section id="tech" class="tech-section" data-aos="fade-up">
+    <h2>Tecnologías que Manejo</h2>
+
+    <div class="tech-grid">
+      <img src="assets/html.png" alt="HTML">
+      <img src="assets/css3.png" alt="CSS">
+      <img src="assets/javascript.png" alt="JavaScript">
+      <img src="assets/nodejs.png" alt="NodeJS">
+      <img src="assets/firebase.png" alt="Firebase">
+      <img src="assets/mongodb.png" alt="MongoDB">
+      <img src="assets/java.png" alt="Java">
+      <img src="assets/github.png" alt="GitHub">
+    </div>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content" data-aos="zoom-in">
+      <span id="closeModal" class="close">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="Imagen del proyecto">
+      <p id="modalDescription"></p>
+      <p><strong>Tecnologías:</strong> <span id="modalTech"></span></p>
+      <a id="modalRepo" href="#" target="_blank">Ver repositorio</a>
+    </div>
+  </div>
+
+  <footer id="contact" data-aos="fade-up">
+    <h2>Contacto</h2>
+    <div class="social-grid">
+      <a href="mailto:miguelangel@gmail.com"><img src="assets/gmail.png"></a>
+      <a href="https://www.facebook.com/miguel.angel.solis.garcia.2025"><img src="assets/Facebooklogo.png"></a>
+      <a href="https://www.instagram.com/miguel_angel_soga16/"><img src="assets/instagram.png"></a>
+      <a href="https://github.com/Miguelectric"><img src="assets/github.png"></a>
+    </div>
+
+    <p>© 2025 Miguel Ángel Solís García</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
